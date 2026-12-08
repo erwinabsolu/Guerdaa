@@ -890,14 +890,10 @@ a {
   margin-top: 8px;
 }
 
-.cta__photo {
-  width: 62%;
-  max-width: 260px;
-  margin: 22px auto 0;
-  aspect-ratio: 4 / 5;
-  border-bottom: 0;
-  border-radius: 22px 22px 0 0;
-  background: #f7dcc3;
+.cta__cutout {
+  width: 88%;
+  max-width: 340px;
+  margin: 18px auto 0;
 }
 
 .cta__name {
@@ -1231,9 +1227,9 @@ a {
     padding-inline: 34px;
   }
 
-  .cta__photo {
+  .cta__cutout {
     width: 100%;
-    max-width: 300px;
+    max-width: 420px;
     margin: 0 auto;
   }
 }
