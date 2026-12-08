@@ -329,7 +329,7 @@
             <a class="btn" href="#appel">Réserver mon appel</a>
             <p class="cta__name">Erwin, fondateur de Guerdaa. C’est lui qui vous interviewe.</p>
           </div>
-          <img class="cta__cutout" src="/assets/img/fondateur.webp" width="800" height="706" alt="Portrait du fondateur de Guerdaa" loading="lazy">
+          <img class="cta__cutout" src="/assets/img/fondateur.webp" width="720" height="1058" alt="Portrait du fondateur de Guerdaa" loading="lazy">
         </div>
       </div>
     </section>
@@ -343,10 +343,10 @@
           <p class="lead">Choisissez un créneau pour un échange de 30&nbsp;minutes. On parle de votre métier, de vos objectifs et de ce qu’on peut filmer chez vous.</p>
         </div>
         <div class="booking">
-          <!-- Calendrier Calendly : à intégrer ici -->
-          <div class="booking__slot" data-slot="reservation">Calendrier de réservation à venir</div>
-          <a class="btn" href="tel:+33641810258">Appeler le 06&nbsp;41&nbsp;81&nbsp;02&nbsp;58</a>
-          <a class="btn btn-light" href="mailto:erwinabsolupro@gmail.com?subject=Appel%20d%C3%A9couverte%20Guerdaa">Écrire un e-mail</a>
+          <!-- Calendrier Calendly : type de rendez-vous « Appel découverte Guerdaa » -->
+          <div class="calendly-inline-widget booking__calendar" id="calendrier" data-url="https://calendly.com/erwinabsolu1/appel-erwin-15-min?primary_color=fa6301&amp;text_color=241b16"></div>
+          <p class="booking__alt">Le calendrier ne s’affiche pas&nbsp;? <a href="https://calendly.com/erwinabsolu1/appel-erwin-15-min" target="_blank" rel="noopener">Ouvrez-le dans un nouvel onglet</a>.</p>
+          <a class="btn btn-light" href="tel:+33641810258">Ou appelez le 06&nbsp;41&nbsp;81&nbsp;02&nbsp;58</a>
         </div>
       </div>
     </section>
@@ -381,6 +381,26 @@
       var reel = document.getElementById("reel");
       if (reel && reel.scrollWidth > reel.clientWidth) {
         reel.scrollLeft = (reel.scrollWidth - reel.clientWidth) / 2;
+      }
+      // Charge le calendrier Calendly seulement quand la section approche de l'écran.
+      var calendar = document.getElementById("calendrier");
+      if (calendar) {
+        var loadCalendar = function () {
+          if (loadCalendar.done) { return; }
+          loadCalendar.done = true;
+          var script = document.createElement("script");
+          script.src = "https://assets.calendly.com/assets/external/widget.js";
+          script.async = true;
+          document.body.appendChild(script);
+        };
+        if ("IntersectionObserver" in window) {
+          var watcher = new IntersectionObserver(function (entries) {
+            if (entries[0].isIntersecting) { loadCalendar(); watcher.disconnect(); }
+          }, { rootMargin: "800px" });
+          watcher.observe(calendar);
+        } else {
+          loadCalendar();
+        }
       }
       var menu = document.querySelector(".menu");
       if (menu) {

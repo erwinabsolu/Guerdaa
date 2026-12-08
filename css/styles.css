@@ -891,9 +891,9 @@ a {
 }
 
 .cta__cutout {
-  width: 88%;
-  max-width: 340px;
-  margin: 18px auto 0;
+  width: 72%;
+  max-width: 300px;
+  margin: 4px -24px 0 auto;
 }
 
 .cta__name {
@@ -906,24 +906,24 @@ a {
 .booking {
   display: grid;
   gap: 14px;
-  padding: 28px 24px;
+  padding: 14px 14px 22px;
   background: var(--white);
   border: 1.5px solid var(--line);
   border-radius: var(--radius-card);
   text-align: center;
 }
 
-.booking__slot {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 150px;
-  padding: 20px;
-  border: 1.5px dashed var(--line);
+.booking__calendar {
+  min-width: 280px;
+  height: 720px;
+  overflow: hidden;
+  background: var(--cream);
   border-radius: var(--radius-item);
-  color: var(--soft);
+}
+
+.booking__alt {
+  color: var(--muted);
   font-size: 14px;
-  font-weight: 600;
 }
 
 /* Pied de page */
@@ -1119,9 +1119,15 @@ a {
   }
 
   .booking {
-    max-width: 640px;
+    max-width: 960px;
     margin-inline: auto;
-    padding: 36px;
+    padding: 24px 24px 30px;
+  }
+
+  .booking .btn {
+    width: auto;
+    justify-self: center;
+    padding-inline: 30px;
   }
 
   .footer {
@@ -1229,8 +1235,8 @@ a {
 
   .cta__cutout {
     width: 100%;
-    max-width: 420px;
-    margin: 0 auto;
+    max-width: 360px;
+    margin: -40px -64px 0 auto;
   }
 }
 
