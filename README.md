@@ -29,5 +29,5 @@ Chaque emplacement vide porte un attribut `data-slot`. Fichiers attendus :
 
 - Préciser le régime de TVA dans les CGV, puis les faire relire
 - Brancher le calendrier Calendly
-- Ajouter les vidéos et la photo
+- Remplacer les vidéos de coulisses par les vidéos montées (histoire, équipes, clients)
 - Retirer la balise `noindex` des pages

@@ -70,11 +70,11 @@
 
       <!-- Carrousel du héros : assets/video/hero-1.mp4 à hero-5.mp4 (vertical 9:16) -->
       <div class="reel" id="reel" aria-label="Exemples de vidéos">
-        <figure class="slot slot-portrait" data-slot="hero-1"><figcaption class="slot__label">Vidéo à venir</figcaption></figure>
-        <figure class="slot slot-portrait" data-slot="hero-2"><figcaption class="slot__label">Vidéo à venir</figcaption></figure>
-        <figure class="slot slot-portrait" data-slot="hero-3"><figcaption class="slot__label">Vidéo à venir</figcaption></figure>
-        <figure class="slot slot-portrait" data-slot="hero-4"><figcaption class="slot__label">Vidéo à venir</figcaption></figure>
-        <figure class="slot slot-portrait" data-slot="hero-5"><figcaption class="slot__label">Vidéo à venir</figcaption></figure>
+        <figure class="slot slot-portrait" data-slot="hero-1"><video data-autoplay muted loop playsinline preload="none" poster="/assets/video/coulisses-1.jpg" aria-label="Coulisses d’un tournage chez un coach"><source src="/assets/video/coulisses-1.mp4" type="video/mp4"></video></figure>
+        <figure class="slot slot-portrait" data-slot="hero-2"><video data-autoplay muted loop playsinline preload="none" poster="/assets/video/coulisses-2.jpg" aria-label="Coulisses d’un tournage en extérieur"><source src="/assets/video/coulisses-2.mp4" type="video/mp4"></video></figure>
+        <figure class="slot slot-portrait" data-slot="hero-3"><video data-autoplay muted loop playsinline preload="none" poster="/assets/video/rendu.jpg" aria-label="Exemple de vidéo montée et sous-titrée"><source src="/assets/video/rendu.mp4" type="video/mp4"></video></figure>
+        <figure class="slot slot-portrait" data-slot="hero-4"><video data-autoplay muted loop playsinline preload="none" poster="/assets/video/coulisses-3.jpg" aria-label="Coulisses d’une interview en boutique"><source src="/assets/video/coulisses-3.mp4" type="video/mp4"></video></figure>
+        <figure class="slot slot-portrait" data-slot="hero-5"><video data-autoplay muted loop playsinline preload="none" poster="/assets/video/coulisses-4.jpg" aria-label="Coulisses d’un tournage en atelier"><source src="/assets/video/coulisses-4.mp4" type="video/mp4"></video></figure>
       </div>
     </section>
 
@@ -170,7 +170,7 @@
             </div>
           </li>
           <li class="step">
-            <div class="slot" data-slot="methode-2"><img src="/assets/img/methode-2.jpg" width="520" height="952" alt="Caméra installée pour une interview" loading="lazy"></div>
+            <div class="slot" data-slot="methode-2"><img src="/assets/img/methode-2.jpg" width="520" height="859" alt="Tournage d’une interview dans un bureau" loading="lazy"></div>
             <div class="step__body">
               <span class="step__number">02</span>
               <h3 class="title-3">On vient chez vous</h3>
@@ -178,7 +178,7 @@
             </div>
           </li>
           <li class="step">
-            <div class="slot" data-slot="methode-3"></div>
+            <div class="slot" data-slot="methode-3"><img src="/assets/img/methode-3.jpg" width="440" height="697" alt="Vidéo montée avec son titre" loading="lazy"></div>
             <div class="step__body">
               <span class="step__number">03</span>
               <h3 class="title-3">On monte</h3>
@@ -186,7 +186,7 @@
             </div>
           </li>
           <li class="step">
-            <div class="slot" data-slot="methode-4"></div>
+            <div class="slot" data-slot="methode-4"><img src="/assets/img/methode-4.jpg" width="480" height="853" alt="Vidéo sous-titrée prête à publier" loading="lazy"></div>
             <div class="step__body">
               <span class="step__number">04</span>
               <h3 class="title-3">Vous validez</h3>
@@ -216,7 +216,7 @@
             </div>
           </div>
           <div class="row">
-            <figure class="slot slot-portrait" data-slot="video-expertise"><figcaption class="slot__label">Vidéo à venir</figcaption></figure>
+            <figure class="slot slot-portrait" data-slot="video-expertise"><video controls playsinline preload="none" poster="/assets/video/rendu.jpg" aria-label="Exemple de vidéo d’expertise"><source src="/assets/video/rendu.mp4" type="video/mp4"></video></figure>
             <div class="row__body">
               <h3 class="title-3">Votre expertise</h3>
               <p>Les problèmes que vous réglez chaque jour, expliqués simplement.</p>
@@ -401,6 +401,24 @@
         } else {
           loadCalendar();
         }
+      }
+      // Lance les vidéos du carrousel quand elles sont visibles, les met en pause sinon.
+      var loops = document.querySelectorAll("video[data-autoplay]");
+      var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (calm || !("IntersectionObserver" in window)) {
+        loops.forEach(function (video) { video.controls = true; });
+      } else {
+        var player = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              var started = entry.target.play();
+              if (started && started.catch) { started.catch(function () {}); }
+            } else {
+              entry.target.pause();
+            }
+          });
+        }, { threshold: 0.25 });
+        loops.forEach(function (video) { player.observe(video); });
       }
       var menu = document.querySelector(".menu");
       if (menu) {
