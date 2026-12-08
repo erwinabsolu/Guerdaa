@@ -5,7 +5,8 @@ Site vitrine de Guerdaa. Site statique (HTML et CSS, sans étape de build), dép
 ## Structure
 
 - `index.html` : page d'accueil
-- `mentions-legales.html` : mentions légales (à compléter)
+- `mentions-legales.html` : mentions légales (champs entre crochets à compléter)
+- `cgv.html` : conditions générales de vente (projet à faire relire)
 - `css/styles.css` : styles, d'après la charte v1.0 (crème, encre, orange, Fraunces, Manrope)
 - `fonts/` : polices hébergées en local (licence OFL)
 - `assets/` : logo, monogramme G, icônes
@@ -21,13 +22,12 @@ Chaque emplacement vide porte un attribut `data-slot`. Fichiers attendus :
 | `coulisses` | `assets/video/coulisses.mp4` | horizontal 16:9 |
 | `fondateur` | `assets/img/fondateur.jpg` | portrait 4:5 |
 | `temoignage-1`, `temoignage-2` | `assets/video/temoignage-1.mp4` ... | vertical 9:16 |
-| `reservation` | code d'intégration du calendrier | Calendly, Cal.com, iClosed... |
+| `reservation` | lien du calendrier | Calendly |
 
 ## Avant le lancement
 
-- Remplacer `assets/logo-guerdaa.png` et `assets/g-guerdaa.png` par les fichiers SVG du kit (ceux-ci sont extraits du PDF de la charte)
-- Brancher le calendrier de réservation
+- Compléter les champs entre crochets des mentions légales et des CGV, puis faire relire les CGV
+- Brancher le calendrier Calendly
 - Écrire le texte « Qui vous filme »
-- Confirmer le prix (HT ou TTC), la garantie et la zone de déplacement
-- Compléter les mentions légales et ajouter les CGV
-- Retirer la balise `noindex` dans `index.html`
+- Ajouter les vidéos et la photo
+- Retirer la balise `noindex` des pages

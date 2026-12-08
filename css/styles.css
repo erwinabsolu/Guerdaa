@@ -618,6 +618,13 @@ a {
   letter-spacing: -0.035em;
 }
 
+.price__tax {
+  font-size: 0.34em;
+  font-weight: 700;
+  letter-spacing: 0;
+  vertical-align: 0.9em;
+}
+
 .price__guarantee {
   padding: 16px 18px;
   background: var(--cream);
@@ -769,6 +776,21 @@ a {
   font-size: 24px;
   font-weight: 800;
   line-height: 1.2;
+}
+
+.page__body ul {
+  display: grid;
+  gap: 8px;
+  padding-left: 22px;
+  list-style: disc;
+}
+
+.page__note {
+  padding: 14px 16px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-small);
+  font-size: 15px;
 }
 
 /* À partir de la tablette */
