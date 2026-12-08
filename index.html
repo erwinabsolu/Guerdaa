@@ -32,7 +32,17 @@
         <a href="#tarif">Tarif</a>
         <a href="#questions">Questions</a>
       </nav>
-      <a class="btn btn-small" href="#appel">Réserver mon appel</a>
+      <a class="btn btn-small header__cta" href="#appel">Réserver mon appel</a>
+      <details class="menu">
+        <summary aria-label="Ouvrir le menu"><span class="menu__icon"></span></summary>
+        <nav class="menu__panel" aria-label="Menu">
+          <a href="#offre">Offre</a>
+          <a href="#methode">Méthode</a>
+          <a href="#tarif">Tarif</a>
+          <a href="#questions">Questions</a>
+          <a class="btn" href="#appel">Réserver mon appel</a>
+        </nav>
+      </details>
     </div>
   </header>
 
@@ -40,50 +50,77 @@
 
     <!-- HÉROS -->
     <section class="hero">
-      <div class="wrap hero__grid">
-        <h1 class="title-1 hero__title">
-          <span><span class="nowrap">Montrez-vous</span> une fois.</span>
-          <span class="title-1__second">Dominez votre secteur.</span>
+      <div class="wrap">
+        <h1 class="hero__title">
+          <span class="hero__first"><span>Montrez-vous une fois.</span></span>
+          <span class="hero__second">Dominez votre secteur.</span>
         </h1>
-        <div class="hero__copy">
-          <p class="lead">Une demi-journée chez vous. 15&nbsp;vidéos qui imposent votre histoire, votre expertise et vos équipes, pour trouver des clients et des salariés au-delà de votre réseau.</p>
-          <div class="actions">
-            <a class="btn" href="#appel">Réserver mon appel</a>
-            <a class="btn btn-outline" href="#methode">Voir la méthode</a>
+        <p class="hero__lead">Une demi-journée chez vous. 15&nbsp;vidéos qui imposent votre histoire, votre expertise et vos équipes, pour trouver des clients et des salariés au-delà de votre réseau.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#appel">Réserver mon appel</a>
+          <a class="btn btn-light" href="#methode">Voir la méthode</a>
+        </div>
+        <hr class="hero__rule">
+        <ul class="pills">
+          <li class="pill">Une demi-journée de tournage</li>
+          <li class="pill">15&nbsp;vidéos livrées en 7&nbsp;jours</li>
+          <li class="pill">Satisfait ou remboursé</li>
+        </ul>
+      </div>
+
+      <!-- Carrousel du héros : assets/video/hero-1.mp4 à hero-5.mp4 (vertical 9:16) -->
+      <div class="reel" id="reel" aria-label="Exemples de vidéos">
+        <figure class="slot slot-portrait" data-slot="hero-1"><figcaption class="slot__label">Vidéo à venir</figcaption></figure>
+        <figure class="slot slot-portrait" data-slot="hero-2"><figcaption class="slot__label">Vidéo à venir</figcaption></figure>
+        <figure class="slot slot-portrait" data-slot="hero-3"><figcaption class="slot__label">Vidéo à venir</figcaption></figure>
+        <figure class="slot slot-portrait" data-slot="hero-4"><figcaption class="slot__label">Vidéo à venir</figcaption></figure>
+        <figure class="slot slot-portrait" data-slot="hero-5"><figcaption class="slot__label">Vidéo à venir</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- UN TOURNAGE, QUINZE VIDÉOS -->
+    <section class="section section-alt" id="offre">
+      <div class="wrap">
+        <div class="split">
+          <div class="section__head">
+            <h2 class="title-2">Un seul tournage, <span class="accent">quinze vidéos</span> qui vendent et recrutent pour vous.</h2>
+            <p class="lead">Cinq interviews, trois vidéos par interview. Vous les payez une fois, elles servent pendant des années.</p>
           </div>
-          <ul class="hero__facts">
-            <li>Une demi-journée de tournage</li>
-            <li>15&nbsp;vidéos livrées en 7&nbsp;jours</li>
-            <li>Vous validez chaque vidéo</li>
-          </ul>
+          <!-- Collage : assets/img/collage-centre.jpg (9:16) et collage-1.jpg à collage-4.jpg -->
+          <div class="collage" aria-hidden="true">
+            <div class="slot collage__a" data-slot="collage-1"></div>
+            <div class="slot collage__b" data-slot="collage-2"></div>
+            <div class="slot collage__c" data-slot="collage-3"></div>
+            <div class="slot collage__d" data-slot="collage-4"></div>
+            <div class="slot collage__phone" data-slot="collage-centre"></div>
+          </div>
         </div>
 
-        <!-- Emplacements vidéo du héros : assets/video/hero-1.mp4, hero-2.mp4, hero-3.mp4 -->
-        <div class="hero__frames" aria-label="Exemples de vidéos">
-          <figure class="slot slot-portrait" data-slot="hero-1"><figcaption class="slot__label">Vidéo à venir : histoire du fondateur</figcaption></figure>
-          <figure class="slot slot-portrait" data-slot="hero-2"><figcaption class="slot__label">Vidéo à venir : expertise</figcaption></figure>
-          <figure class="slot slot-portrait" data-slot="hero-3"><figcaption class="slot__label">Vidéo à venir : portrait d’équipe</figcaption></figure>
+        <div class="banner">
+          <h3 class="banner__title">Vos vidéos travaillent pendant que vous travaillez.</h3>
+          <p>Prêtes à frapper sur Instagram, TikTok, LinkedIn et YouTube. Et aussi sur votre site, dans vos devis et dans vos offres d’emploi.</p>
+          <a class="btn btn-cream" href="#appel">Réserver mon appel</a>
         </div>
       </div>
     </section>
 
     <!-- PROBLÈME -->
-    <section class="section section-ruled">
+    <section class="section">
       <div class="wrap">
         <div class="section__head">
-          <h2 class="title-2">Le bouche-à-oreille ne suffit plus.</h2>
+          <h2 class="title-2">Le bouche-à-oreille ne suffit plus<span class="dot">.</span></h2>
           <p class="lead">Il vous a amené jusqu’ici. Mais ceux qui ne vous connaissent pas ne voient rien, pendant que vos concurrents se montrent.</p>
         </div>
-        <div class="pains">
-          <div class="pains__item">
+        <div class="cards cards-3">
+          <div class="card">
             <h3 class="title-3">Vous n’avez pas le temps.</h3>
             <p>Vos journées sont pleines. Vos vidéos dorment dans votre téléphone.</p>
           </div>
-          <div class="pains__item">
+          <div class="card">
             <h3 class="title-3">Le montage n’est pas votre métier.</h3>
             <p>Couper, sous-titrer, publier&nbsp;: des soirées entières pour un résultat qui ne vous plaît pas.</p>
           </div>
-          <div class="pains__item">
+          <div class="card">
             <h3 class="title-3">Vous n’aimez pas la caméra.</h3>
             <p>Réciter un texte face à un téléphone, ce n’est pas vous. On ne vous le demandera pas.</p>
           </div>
@@ -91,76 +128,25 @@
       </div>
     </section>
 
-    <!-- OFFRE -->
-    <section class="section section-white" id="offre">
+    <!-- L'OFFRE EN CHIFFRES -->
+    <section class="section section-alt">
       <div class="wrap">
-        <div class="offer">
-          <div>
-            <div class="section__head">
-              <h2 class="title-2">Un tournage. Quinze vidéos qui vendent et recrutent pendant que vous travaillez.</h2>
-              <p class="lead">Cinq interviews, trois vidéos par interview.</p>
-            </div>
-            <dl class="kinds">
-              <div>
-                <dt>Votre histoire</dt>
-                <dd>Pourquoi vous avez créé l’entreprise, et les décisions qui l’ont construite.</dd>
-              </div>
-              <div>
-                <dt>Votre expertise</dt>
-                <dd>Les problèmes que vous réglez chaque jour, expliqués simplement.</dd>
-              </div>
-              <div>
-                <dt>Vos équipes</dt>
-                <dd>Les visages et le savoir-faire de ceux qui font le travail.</dd>
-              </div>
-            </dl>
-          </div>
-
-          <!-- Planche des 15 vidéos : assets/video/planche-01.mp4 à planche-15.mp4 (une colonne = une interview) -->
-          <figure class="board">
-            <div class="board__heads" aria-hidden="true">
-              <span>Votre histoire</span>
-              <span>Votre expertise</span>
-              <span>Équipe</span>
-              <span>Équipe</span>
-              <span>Équipe</span>
-            </div>
-            <div class="board__grid">
-              <div class="slot slot-portrait" data-slot="planche-01"></div>
-              <div class="slot slot-portrait" data-slot="planche-02"></div>
-              <div class="slot slot-portrait" data-slot="planche-03"></div>
-              <div class="slot slot-portrait" data-slot="planche-04"></div>
-              <div class="slot slot-portrait" data-slot="planche-05"></div>
-              <div class="slot slot-portrait" data-slot="planche-06"></div>
-              <div class="slot slot-portrait" data-slot="planche-07"></div>
-              <div class="slot slot-portrait" data-slot="planche-08"></div>
-              <div class="slot slot-portrait" data-slot="planche-09"></div>
-              <div class="slot slot-portrait" data-slot="planche-10"></div>
-              <div class="slot slot-portrait" data-slot="planche-11"></div>
-              <div class="slot slot-portrait" data-slot="planche-12"></div>
-              <div class="slot slot-portrait" data-slot="planche-13"></div>
-              <div class="slot slot-portrait" data-slot="planche-14"></div>
-              <div class="slot slot-portrait" data-slot="planche-15"></div>
-            </div>
-            <figcaption class="board__caption">Les 15&nbsp;vidéos d’un tournage. Une colonne par interview.</figcaption>
-          </figure>
+        <div class="section__head">
+          <h2 class="title-2">L’offre Guerdaa<span class="dot">.</span></h2>
+          <p class="lead">Votre équipe devient votre machine de guerre.</p>
         </div>
-
-        <div class="extras">
-          <div>
-            <h3 class="title-3">Avec vos 15&nbsp;vidéos, vous recevez aussi</h3>
-            <ul class="ticks ticks-spaced">
-              <li>Les versions sans habillage et les rushs</li>
-              <li>Un calendrier de publication sur 8&nbsp;semaines, textes compris</li>
-              <li>Les autorisations de droit à l’image, signées</li>
-              <li>Une fiche pour continuer seul</li>
-              <li>Un bilan à 60&nbsp;jours</li>
-            </ul>
+        <div class="cards cards-3">
+          <div class="card">
+            <p class="stat__figure">15</p>
+            <p class="stat__label">vidéos verticales, montées et sous-titrées</p>
           </div>
-          <div class="extras__note">
-            <h3 class="title-3">Prêtes à frapper partout.</h3>
-            <p>Instagram, TikTok, LinkedIn et YouTube. Et aussi votre site, vos devis et vos offres d’emploi.</p>
-            <p><strong>Vous les payez une fois. Elles servent pendant des années.</strong></p>
+          <div class="card">
+            <p class="stat__figure">7&nbsp;jours</p>
+            <p class="stat__label">pour recevoir vos vidéos après le tournage</p>
+          </div>
+          <div class="card">
+            <p class="stat__figure">½&nbsp;journée</p>
+            <p class="stat__label">de votre temps, dans vos locaux</p>
           </div>
         </div>
       </div>
@@ -170,80 +156,98 @@
     <section class="section" id="methode">
       <div class="wrap">
         <div class="section__head">
-          <h2 class="title-2">Votre équipe devient votre machine de guerre.</h2>
-          <p class="lead">Quatre étapes. Vous ne touchez à rien.</p>
+          <h2 class="title-2">Notre méthode<span class="dot">.</span></h2>
+          <p class="lead">De la préparation à la livraison, vous ne touchez à rien.</p>
         </div>
-        <ol class="steps">
-          <li class="steps__item">
-            <h3 class="title-3">On vous écoute.</h3>
-            <p>Un appel de 30&nbsp;minutes pour comprendre votre métier. Vous recevez la liste des 15&nbsp;sujets et vous la validez avant notre venue.</p>
+        <!-- Images de la méthode : assets/img/methode-1.jpg à methode-4.jpg -->
+        <ol class="cards steps">
+          <li class="step">
+            <div class="slot" data-slot="methode-1"></div>
+            <div class="step__body">
+              <span class="step__number">01</span>
+              <h3 class="title-3">On vous écoute</h3>
+              <p>Un appel de 30&nbsp;minutes pour comprendre votre métier. Vous validez la liste des 15&nbsp;sujets avant notre venue.</p>
+            </div>
           </li>
-          <li class="steps__item">
-            <h3 class="title-3">On vient chez vous.</h3>
-            <p>Une demi-journée, cinq interviews. On pose les questions, vous répondez comme à un client. Rien à réciter.</p>
+          <li class="step">
+            <div class="slot" data-slot="methode-2"></div>
+            <div class="step__body">
+              <span class="step__number">02</span>
+              <h3 class="title-3">On vient chez vous</h3>
+              <p>Une demi-journée, cinq interviews. On pose les questions, vous répondez comme à un client.</p>
+            </div>
           </li>
-          <li class="steps__item">
-            <h3 class="title-3">On monte.</h3>
-            <p>Montage, sous-titres, habillage. Pendant ce temps, vous faites votre métier.</p>
+          <li class="step">
+            <div class="slot" data-slot="methode-3"></div>
+            <div class="step__body">
+              <span class="step__number">03</span>
+              <h3 class="title-3">On monte</h3>
+              <p>Montage, sous-titres, habillage. Pendant ce temps, vous faites votre métier.</p>
+            </div>
           </li>
-          <li class="steps__item">
-            <h3 class="title-3">Vous validez.</h3>
-            <p>Vos 15&nbsp;vidéos arrivent sous 7&nbsp;jours. Une série de corrections est incluse.</p>
+          <li class="step">
+            <div class="slot" data-slot="methode-4"></div>
+            <div class="step__body">
+              <span class="step__number">04</span>
+              <h3 class="title-3">Vous validez</h3>
+              <p>Vos 15&nbsp;vidéos arrivent sous 7&nbsp;jours, avec le calendrier de publication. Une série de corrections est incluse.</p>
+            </div>
           </li>
         </ol>
-
-        <div class="backstage">
-          <div class="who__copy">
-            <h3 class="title-3">Comment se passe un tournage</h3>
-            <p class="muted">Pas de plateau, pas de texte à apprendre. Une conversation dans vos locaux, avec vos mots.</p>
-          </div>
-          <!-- Coulisses : assets/video/coulisses.mp4 -->
-          <figure class="slot slot-wide" data-slot="coulisses"><figcaption class="slot__label">Vidéo à venir : coulisses d’un tournage</figcaption></figure>
-        </div>
       </div>
     </section>
 
-    <!-- QUI VOUS FILME -->
-    <section class="section section-ruled">
-      <div class="wrap who">
-        <!-- Photo du fondateur : assets/img/fondateur.jpg -->
-        <figure class="slot slot-photo who__photo" data-slot="fondateur"><figcaption class="slot__label">Photo à venir</figcaption></figure>
-        <div class="who__copy">
-          <h2 class="title-2">Qui vous filme</h2>
-          <!-- TEXTE PROVISOIRE : à remplacer par ton histoire, avec tes mots. -->
-          <p class="lead">Je m’appelle Erwin. Mon métier, c’est de mettre les gens à l’aise devant une caméra et de leur faire raconter ce qu’ils savent faire.</p>
-          <p class="body muted">Je viens chez vous, je vous écoute, et je repars avec ce qui fait que vos clients vous choisissent.</p>
-          <div class="who__aside">
-            <h3 class="title-3">Pourquoi pas un monteur ou un alternant&nbsp;?</h3>
-            <p class="body">Un monteur monte ce que vous lui donnez. Un alternant met des mois à connaître votre métier. Nous, on vous fait parler en une demi-journée, et on repart avec quinze vidéos.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- OPTION TÉMOIGNAGES -->
-    <section class="section section-ruled">
+    <!-- VOS VIDÉOS -->
+    <section class="section section-alt">
       <div class="wrap">
-        <div class="option">
-          <div class="option__copy">
-            <h2 class="title-2">Faites parler vos clients.</h2>
-            <p class="lead">En option, on filme deux de vos clients. Vous nous donnez deux noms, on les contacte, on se déplace, on filme.</p>
-            <p class="muted">Vous recevez deux témoignages complets et quatre à six extraits courts.</p>
+        <div class="section__head">
+          <p class="eyebrow">Ce que vous recevez</p>
+          <h2 class="title-2">Vos vidéos<span class="dot">.</span></h2>
+          <p class="lead">Des histoires vraies, racontées par celles et ceux qui font l’entreprise.</p>
+        </div>
+        <!-- Vidéos d'exemple : assets/video/video-histoire.mp4, video-expertise.mp4, video-equipes.mp4, video-clients.mp4 -->
+        <div class="rows">
+          <div class="row">
+            <figure class="slot slot-portrait" data-slot="video-histoire"><figcaption class="slot__label">Vidéo à venir</figcaption></figure>
+            <div class="row__body">
+              <h3 class="title-3">Votre histoire</h3>
+              <p>Pourquoi vous avez créé l’entreprise, et les décisions qui l’ont construite.</p>
+              <p class="row__note">Le fondateur</p>
+            </div>
           </div>
-          <!-- Témoignages : assets/video/temoignage-1.mp4, temoignage-2.mp4 -->
-          <div class="option__frames">
-            <figure class="slot slot-portrait" data-slot="temoignage-1"><figcaption class="slot__label">Témoignage à venir</figcaption></figure>
-            <figure class="slot slot-portrait" data-slot="temoignage-2"><figcaption class="slot__label">Témoignage à venir</figcaption></figure>
+          <div class="row">
+            <figure class="slot slot-portrait" data-slot="video-expertise"><figcaption class="slot__label">Vidéo à venir</figcaption></figure>
+            <div class="row__body">
+              <h3 class="title-3">Votre expertise</h3>
+              <p>Les problèmes que vous réglez chaque jour, expliqués simplement.</p>
+              <p class="row__note">Le fondateur</p>
+            </div>
+          </div>
+          <div class="row">
+            <figure class="slot slot-portrait" data-slot="video-equipes"><figcaption class="slot__label">Vidéo à venir</figcaption></figure>
+            <div class="row__body">
+              <h3 class="title-3">Vos équipes</h3>
+              <p>Les visages et le savoir-faire de ceux qui font le travail.</p>
+              <p class="row__note">Vos collaborateurs</p>
+            </div>
+          </div>
+          <div class="row">
+            <figure class="slot slot-portrait" data-slot="video-clients"><figcaption class="slot__label">Vidéo à venir</figcaption></figure>
+            <div class="row__body">
+              <h3 class="title-3">Vos clients</h3>
+              <p>Vous nous donnez deux noms. On les contacte, on se déplace, on filme.</p>
+              <p class="row__note">En option</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- TARIF -->
-    <section class="section section-white" id="tarif">
+    <section class="section" id="tarif">
       <div class="wrap">
         <div class="section__head">
-          <h2 class="title-2">Un prix. Une prestation. Pas d’abonnement.</h2>
+          <h2 class="title-2">Un prix. Une prestation. Pas d’abonnement<span class="dot">.</span></h2>
         </div>
         <div class="price">
           <div class="price__card">
@@ -252,31 +256,33 @@
             <p class="price__guarantee">Si vous n’êtes pas satisfait, on vous rembourse.</p>
             <a class="btn" href="#appel">Réserver mon appel</a>
           </div>
-          <div class="price__list">
+          <div class="card">
             <h3 class="title-3">Ce que le prix comprend</h3>
             <ul class="ticks">
               <li>Un appel de préparation et la liste de vos 15&nbsp;sujets</li>
               <li>Une demi-journée de tournage chez vous, déplacement inclus</li>
               <li>15&nbsp;vidéos verticales, montées et sous-titrées</li>
               <li>Les versions sans habillage et les rushs</li>
-              <li>Le calendrier de publication et les textes</li>
+              <li>Le calendrier de publication sur 8&nbsp;semaines et les textes</li>
               <li>Les autorisations de droit à l’image</li>
               <li>Une série de corrections</li>
               <li>Un bilan à 60&nbsp;jours</li>
             </ul>
-            <p class="muted">Tournages en France et en Belgique uniquement.</p>
+            <p>Tournages en France et en Belgique uniquement.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- QUESTIONS -->
-    <section class="section" id="questions">
-      <div class="wrap">
-        <div class="section__head">
-          <h2 class="title-2">Vos questions</h2>
+    <section class="section section-alt" id="questions">
+      <div class="wrap faq">
+        <div class="faq__head">
+          <h2 class="faq__title">FAQ</h2>
+          <p class="lead">Les questions qu’on nous pose avant de réserver.</p>
+          <a class="btn btn-auto" href="#appel">Réserver mon appel</a>
         </div>
-        <div class="faq">
+        <div class="faq__list">
           <details>
             <summary>Je ne suis pas à l’aise devant la caméra.</summary>
             <p>Vous n’avez rien à réciter. On vous pose des questions, vous répondez comme à un client, et on garde ce qui vous ressemble.</p>
@@ -286,12 +292,16 @@
             <p>Un appel de 30&nbsp;minutes, une demi-journée de tournage, puis la validation des vidéos.</p>
           </details>
           <details>
-            <summary>Et si un salarié filmé quitte l’entreprise&nbsp;?</summary>
-            <p>Vous restez le visage de l’entreprise, vos équipes montrent le métier. Chaque personne filmée signe une autorisation qui précise la durée et les usages.</p>
+            <summary>Pourquoi pas un monteur ou un alternant&nbsp;?</summary>
+            <p>Un monteur monte ce que vous lui donnez. Un alternant met des mois à connaître votre métier. Nous, on vous fait parler en une demi-journée, et on repart avec quinze vidéos.</p>
           </details>
           <details>
             <summary>Et si le résultat ne me plaît pas&nbsp;?</summary>
             <p>Une série de corrections est incluse. Si vous n’êtes toujours pas satisfait, on vous rembourse. Les conditions sont détaillées dans nos <a href="/cgv">conditions générales de vente</a>.</p>
+          </details>
+          <details>
+            <summary>Et si un salarié filmé quitte l’entreprise&nbsp;?</summary>
+            <p>Vous restez le visage de l’entreprise, vos équipes montrent le métier. Chaque personne filmée signe une autorisation qui précise la durée et les usages.</p>
           </details>
           <details>
             <summary>Les vidéos m’appartiennent&nbsp;?</summary>
@@ -309,26 +319,52 @@
       </div>
     </section>
 
-    <!-- APPEL FINAL -->
-    <section class="section section-ink" id="appel">
-      <div class="wrap call">
-        <div class="call__copy">
-          <h2 class="title-2">Prêt à sortir de l’ombre en une demi-journée&nbsp;?</h2>
-          <p class="lead">Chaque mois sans vous montrer, un concurrent prend la place. Réservez 30&nbsp;minutes&nbsp;: on parle de votre métier et on voit si on peut vous aider.</p>
+    <!-- APPEL À L'ACTION -->
+    <section class="section">
+      <div class="wrap">
+        <div class="cta">
+          <div class="cta__copy">
+            <h2 class="title-2">Prêt à sortir de l’ombre en une demi-journée&nbsp;?</h2>
+            <p class="lead">Chaque mois sans vous montrer, un concurrent prend la place. Prenez la vôtre.</p>
+            <a class="btn" href="#appel">Réserver mon appel</a>
+            <p class="cta__name">Erwin, fondateur de Guerdaa. C’est lui qui vous interviewe.</p>
+          </div>
+          <!-- Photo du fondateur : assets/img/fondateur.png (portrait détouré, 4:5) -->
+          <figure class="slot cta__photo" data-slot="fondateur"><figcaption class="slot__label">Photo à venir</figcaption></figure>
         </div>
-        <!-- Calendrier de réservation : intégrer ici le lien Calendly dès qu'il est créé -->
-        <div class="call__booking" data-slot="reservation">Calendrier de réservation à brancher</div>
+      </div>
+    </section>
+
+    <!-- PRISE DE RENDEZ-VOUS -->
+    <section class="section section-alt" id="appel">
+      <div class="wrap">
+        <div class="section__head section__head-center">
+          <p class="eyebrow">Appel découverte</p>
+          <h2 class="title-2">Parlons de votre entreprise<span class="dot">.</span></h2>
+          <p class="lead">Choisissez un créneau pour un échange de 30&nbsp;minutes. On parle de votre métier, de vos objectifs et de ce qu’on peut filmer chez vous.</p>
+        </div>
+        <div class="booking">
+          <!-- Calendrier Calendly : à intégrer ici -->
+          <div class="booking__slot" data-slot="reservation">Calendrier de réservation à venir</div>
+          <a class="btn" href="tel:+33641810258">Appeler le 06&nbsp;41&nbsp;81&nbsp;02&nbsp;58</a>
+          <a class="btn btn-light" href="mailto:erwinabsolupro@gmail.com?subject=Appel%20d%C3%A9couverte%20Guerdaa">Écrire un e-mail</a>
+        </div>
       </div>
     </section>
 
   </main>
 
   <footer class="footer">
-    <div class="wrap footer__row">
+    <div class="footer__card">
       <a class="footer__logo" href="/" aria-label="Guerdaa, accueil">
         <img src="/assets/logo-guerdaa.png" width="826" height="166" alt="Guerdaa" loading="lazy">
       </a>
-      <nav class="footer__links" aria-label="Pied de page">
+      <div class="footer__contact">
+        <span>France et Belgique</span>
+        <a href="mailto:erwinabsolupro@gmail.com">erwinabsolupro@gmail.com</a>
+      </div>
+      <nav class="footer__nav" aria-label="Pied de page">
+        <h2>Navigation</h2>
         <a href="#offre">Offre</a>
         <a href="#methode">Méthode</a>
         <a href="#tarif">Tarif</a>
@@ -336,8 +372,24 @@
         <a href="/mentions-legales">Mentions légales</a>
         <a href="/cgv">CGV</a>
       </nav>
-      <p class="muted">© 2026 Guerdaa</p>
+      <p class="footer__legal">© 2026 Guerdaa. Tous droits réservés.</p>
     </div>
   </footer>
+
+  <script>
+    // Centre le carrousel sur la vidéo du milieu et referme le menu après un clic.
+    (function () {
+      var reel = document.getElementById("reel");
+      if (reel && reel.scrollWidth > reel.clientWidth) {
+        reel.scrollLeft = (reel.scrollWidth - reel.clientWidth) / 2;
+      }
+      var menu = document.querySelector(".menu");
+      if (menu) {
+        menu.addEventListener("click", function (event) {
+          if (event.target.closest("a")) { menu.removeAttribute("open"); }
+        });
+      }
+    })();
+  </script>
 </body>
 </html>

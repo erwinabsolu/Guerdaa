@@ -5,7 +5,7 @@ Site vitrine de Guerdaa. Site statique (HTML et CSS, sans étape de build), dép
 ## Structure
 
 - `index.html` : page d'accueil
-- `mentions-legales.html` : mentions légales (champs entre crochets à compléter)
+- `mentions-legales.html` : mentions légales
 - `cgv.html` : conditions générales de vente (projet à faire relire)
 - `css/styles.css` : styles, d'après la charte v1.0 (crème, encre, orange, Fraunces, Manrope)
 - `fonts/` : polices hébergées en local (licence OFL)
@@ -17,17 +17,17 @@ Chaque emplacement vide porte un attribut `data-slot`. Fichiers attendus :
 
 | Emplacement | Fichier | Format |
 |---|---|---|
-| `hero-1` à `hero-3` | `assets/video/hero-1.mp4` ... | vertical 9:16 |
-| `planche-01` à `planche-15` | `assets/video/planche-01.mp4` ... | vertical 9:16 |
-| `coulisses` | `assets/video/coulisses.mp4` | horizontal 16:9 |
-| `fondateur` | `assets/img/fondateur.jpg` | portrait 4:5 |
-| `temoignage-1`, `temoignage-2` | `assets/video/temoignage-1.mp4` ... | vertical 9:16 |
-| `reservation` | lien du calendrier | Calendly |
+| `hero-1` à `hero-5` | `assets/video/hero-1.mp4` ... | vertical 9:16 |
+| `collage-centre` | `assets/img/collage-centre.jpg` | vertical 9:16 |
+| `collage-1` à `collage-4` | `assets/img/collage-1.jpg` ... | carré ou 4:5 |
+| `methode-1` à `methode-4` | `assets/img/methode-1.jpg` ... | vertical |
+| `video-histoire`, `video-expertise`, `video-equipes`, `video-clients` | `assets/video/video-histoire.mp4` ... | vertical 9:16 |
+| `fondateur` | `assets/img/fondateur.png` | portrait détouré 4:5 |
+| `reservation` | calendrier Calendly | intégration en ligne |
 
 ## Avant le lancement
 
-- Compléter les champs entre crochets des mentions légales et des CGV, puis faire relire les CGV
+- Préciser le régime de TVA dans les CGV, puis les faire relire
 - Brancher le calendrier Calendly
-- Écrire le texte « Qui vous filme »
 - Ajouter les vidéos et la photo
 - Retirer la balise `noindex` des pages
