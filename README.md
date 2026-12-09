@@ -1,33 +1,27 @@
 # Guerdaa
 
-Site vitrine de Guerdaa. Site statique (HTML et CSS, sans étape de build), déployé sur Vercel.
+UGC creators who live it : marketplace de créatrices UGC qui vivent avec une maladie chronique (endométriose, SOPK, adénomyose…), en anglais, pour le marché américain. Version bêta.
 
-## Structure
+Site statique (HTML et CSS, sans étape de build), déployé sur Vercel.
 
-- `index.html` : page d'accueil
-- `mentions-legales.html` : mentions légales
-- `cgv.html` : conditions générales de vente (projet à faire relire)
-- `css/styles.css` : styles, d'après la charte v1.0 (crème, encre, orange, Fraunces, Manrope)
-- `fonts/` : polices hébergées en local (licence OFL)
-- `assets/` : logo, monogramme G, icônes
+## Fichiers
 
-## Emplacements médias
+- `index.html` : la marketplace (accueil, page créatrices, page marques et catalogue)
+- `mentions-legales.html` : mentions légales (identité de l'éditeur, hébergeur)
+- `fonts/` : Plus Jakarta Sans pour la marketplace, Fraunces et Manrope pour la page de mentions légales (licence OFL)
+- `assets/supabase.js` : client Supabase (v2.45.4), hébergé sur le site
+- `css/styles.css` : styles de la page de mentions légales
 
-Chaque emplacement vide porte un attribut `data-slot`. Fichiers attendus :
+## Fonctionnement
 
-| Emplacement | Fichier | Format |
-|---|---|---|
-| `hero-1` à `hero-5` | `assets/video/hero-1.mp4` ... | vertical 9:16 |
-| `collage-centre` | `assets/img/collage-centre.jpg` | vertical 9:16 |
-| `collage-1` à `collage-4` | `assets/img/collage-1.jpg` ... | carré ou 4:5 |
-| `methode-1` à `methode-4` | `assets/img/methode-1.jpg` ... | vertical |
-| `video-histoire`, `video-expertise`, `video-equipes`, `video-clients` | `assets/video/video-histoire.mp4` ... | vertical 9:16 |
-| `fondateur` | `assets/img/fondateur.png` | portrait détouré 4:5 |
-| `reservation` | calendrier Calendly | intégration en ligne |
+- Inscription créatrice : la vidéo va dans le bucket privé `ugc-videos` (dossier `en_attente/`), le profil dans la table `ugc_creatrices` avec le statut `en_attente`.
+- Publier un profil : passer `statut` à `publie` dans Supabase. Seuls les profils publiés sont visibles, sans leur e-mail.
+- Catalogue vide : les marques laissent leur contact pour un accès anticipé (table `ugc_marques`, `creatrice_cliquee = early_access`).
+- Catalogue rempli : la marque clique sur « See contact », laisse entreprise, site et e-mail pro, puis paie 99 $ par mois par lien Stripe (`client_reference_id` = id de la ligne `ugc_marques`).
+- Mesure : PostHog (événements `profil_cree`, `visite_marques`, `clic_voir_contact`, `acces_anticipe`, `vers_paiement`).
 
-## Avant le lancement
+## Avant d'ouvrir le paiement
 
-- Préciser le régime de TVA dans les CGV, puis les faire relire
-- Brancher le calendrier Calendly
-- Remplacer les vidéos de coulisses par les vidéos montées (histoire, équipes, clients)
-- Retirer la balise `noindex` des pages
+- Passer le lien Stripe du mode test au mode réel (`CFG.pay` dans `index.html`)
+- Politique de confidentialité en anglais (données de santé des créatrices)
+- Modèle de contrat de cession de droits promis aux marques
