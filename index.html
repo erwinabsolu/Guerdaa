@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Guerdaa · UGC creators who live it</title>
-<meta name="description" content="Work with UGC creators who live with a chronic illness. Free profile for creators, one monthly plan for brands, no commission.">
-<meta name="claude:search" content="Guerdaa marketplace preview in English, laid out like a modern UGC platform: bold geometric headline with a highlighted phrase, a grid of small condition cards with arrows, and a scrolling wall of vertical video tiles on the right. Creators living with endometriosis, PCOS or adenomyosis create a free profile; brands pay 99 dollars a month for every contact. Warm cream and peach background, orange Guerdaa logo and accents, near-black buttons.">
+<title>Guerdaa · Créatrices UGC qui vivent la maladie</title>
+<meta name="description" content="Travaillez avec des créatrices UGC qui vivent avec une maladie chronique. Profil gratuit pour les créatrices, un abonnement pour les marques, sans commission.">
+<meta name="claude:search" content="Guerdaa, marketplace UGC en français, en bêta : des créatrices qui vivent avec une maladie chronique (endométriose, SOPK, adénomyose, maladies auto-immunes) créent un profil gratuit avec une vidéo et leur prix ; les marques paient 99 euros par mois pour tous les contacts. Grand titre très gras avec une phrase surlignée, petites cartes à flèche, mur de vidéos verticales qui défile, fond crème et pêche, logo orange.">
 <meta name="theme-color" content="#FDF6ED">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -64,7 +64,7 @@ a{color:inherit}
 .label{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:18px;color:var(--ink);margin-bottom:12px}
 .beta{padding:3px 10px;border-radius:999px;background:var(--ink);color:var(--cream);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
 .hero h1{font-size:clamp(40px,5.6vw,76px);line-height:1.04}
-.hl{display:inline;padding:0 .12em;margin:0 -.04em;background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.92) 70%,rgba(255,255,255,.55));color:var(--orange);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hl{display:inline;padding:0 .12em;margin:0 -.04em;background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.92) 70%,rgba(255,255,255,.55)) no-repeat 0 85%/100% 80%;color:var(--orange);-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .hero__sub{margin-top:18px;max-width:600px;font-size:clamp(18px,1.6vw,22px);line-height:1.4}
 .tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:28px}
 .tile{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:70px;padding:12px 14px;border-radius:6px;border:1.5px solid rgba(255,255,255,.95);background:rgba(255,255,255,.5);box-shadow:0 1px 2px rgba(36,27,22,.04);text-decoration:none;color:var(--ink);font-size:15px;font-weight:600;line-height:1.25;transition:background-color .15s,box-shadow .15s}
@@ -129,7 +129,7 @@ label.f,.f{display:grid;gap:6px;font-weight:600;font-size:14px}
 .file:focus-within{outline:3px solid var(--orange);outline-offset:2px}
 .hint{font-weight:400;font-size:13px;line-height:1.45;color:var(--muted)}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.money{position:relative}.money input{padding-left:30px!important}.money::before{content:"$";position:absolute;left:14px;bottom:13px;font-weight:600}
+.money{position:relative}.money input{padding-right:36px!important}.money::after{content:"€";position:absolute;right:14px;bottom:13px;font-weight:600}
 .checks{display:grid;gap:10px}
 label.c{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;align-items:start;font-weight:400;font-size:14px;line-height:1.45}
 label.c input{width:20px;height:20px;margin:0;accent-color:var(--orange)}
@@ -201,150 +201,150 @@ posthog.register({site:'guerdaa-ugc'});
 </head>
 <body>
 
-<div class="bar" id="bar">Preview: nothing you fill in here is sent.</div>
-<nav class="nav" aria-label="Main"><div class="wrap nav__row">
-  <a class="nav__logo" href="#" aria-label="Guerdaa, home"><img src="assets/logo-guerdaa.png" width="826" height="166" alt="Guerdaa"></a>
-  <div class="nav__links"><a href="#brands">For brands</a><a href="#creator">For creators</a><a href="#pricing">Pricing</a></div>
-  <div class="nav__right"><a class="btn btn-white" href="#catalog">See creators</a><a class="btn" href="#creator">Join as a creator</a></div>
+<div class="bar" id="bar">Aperçu : rien de ce que vous remplissez ici n'est envoyé.</div>
+<nav class="nav" aria-label="Navigation principale"><div class="wrap nav__row">
+  <a class="nav__logo" href="#" aria-label="Guerdaa, accueil"><img src="assets/logo-guerdaa.png" width="826" height="166" alt="Guerdaa"></a>
+  <div class="nav__links"><a href="#marques">Pour les marques</a><a href="#creatrice">Pour les créatrices</a><a href="#tarif">Tarif</a></div>
+  <div class="nav__right"><a class="btn btn-white" href="#catalogue">Voir les créatrices</a><a class="btn" href="#creatrice">Je suis créatrice</a></div>
 </div></nav>
 
-<!-- HOME -->
+<!-- ACCUEIL -->
 <main id="v-home" class="view">
   <section class="hero"><div class="wrap hero__grid">
     <div class="hero__text">
-      <p class="label">UGC platform · chronic illness <span class="beta">Beta</span></p>
-      <h1>Work with UGC creators who <span class="hl">actually live it.</span></h1>
-      <p class="hero__sub">Creators living with endometriosis, PCOS and other chronic illnesses. They talk like your customers because they live the same thing.</p>
+      <p class="label">Plateforme UGC · maladies chroniques <span class="beta">Bêta</span></p>
+      <h1>Travaillez avec des créatrices UGC qui <span class="hl">vivent vraiment la maladie.</span></h1>
+      <p class="hero__sub">Endométriose, SOPK, maladies auto-immunes… Elles parlent comme vos clientes, parce qu'elles vivent la même chose.</p>
       <div class="tiles">
-        <a class="tile wide" href="#catalog" data-filter="All"><svg class="tile__icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M1.5 8h13M8 1.5c2 2 2 11 0 13M8 1.5c-2 2-2 11 0 13" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>See all creators<svg class="tile__arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
-        <a class="tile" href="#catalog" data-filter="Endometriosis"><span class="dot" style="background:#fa6301"></span>Endometriosis<svg class="tile__arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
-        <a class="tile" href="#catalog" data-filter="PCOS"><span class="dot" style="background:#e9a06b"></span>PCOS<svg class="tile__arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
-        <a class="tile" href="#catalog" data-filter="Adenomyosis"><span class="dot" style="background:#a53e00"></span>Adenomyosis<svg class="tile__arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
-        <a class="tile" href="#catalog" data-filter="All"><span class="dot" style="background:#241b16"></span>Other chronic illness<svg class="tile__arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
-        <a class="tile wide" href="#creator"><svg class="tile__icon" viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="4" width="9.5" height="8" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 7l3.5-2v6L11 9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>I'm a creator: free profile<svg class="tile__arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+        <a class="tile wide" href="#catalogue" data-filter="Toutes"><svg class="tile__icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M1.5 8h13M8 1.5c2 2 2 11 0 13M8 1.5c-2 2-2 11 0 13" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>Voir toutes les créatrices<svg class="tile__arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+        <a class="tile" href="#catalogue" data-filter="Endométriose"><span class="dot" style="background:#fa6301"></span>Endométriose<svg class="tile__arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+        <a class="tile" href="#catalogue" data-filter="SOPK"><span class="dot" style="background:#e9a06b"></span>SOPK<svg class="tile__arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+        <a class="tile" href="#catalogue" data-filter="Adénomyose"><span class="dot" style="background:#a53e00"></span>Adénomyose<svg class="tile__arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+        <a class="tile" href="#catalogue" data-filter="Toutes"><span class="dot" style="background:#241b16"></span>Autre maladie chronique<svg class="tile__arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+        <a class="tile wide" href="#creatrice"><svg class="tile__icon" viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="4" width="9.5" height="8" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 7l3.5-2v6L11 9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Je suis créatrice : profil gratuit<svg class="tile__arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
       </div>
     </div>
     <div class="wall" id="wall" aria-hidden="true"></div>
   </div></section>
 
   <section class="band"><div class="wrap">
-    <h2>Guerdaa is the UGC platform for brands that serve women with a chronic illness.</h2>
-    <p class="band__sub">No agency, no commission. You find the creator, you talk, you pay her directly.</p>
+    <h2>Guerdaa, la plateforme UGC des créatrices qui vivent avec une maladie chronique.</h2>
+    <p class="band__sub">Pas d'agence, pas de commission. Vous trouvez la créatrice, vous échangez, vous la payez directement.</p>
     <div class="steps">
-      <div class="step"><small>Step 1</small><h3>Find creators who live it</h3><p>Browse creators living with endometriosis, PCOS and other chronic illnesses. Watch their sample video.</p><a href="#catalog">See the creators</a></div>
-      <div class="step"><small>Step 2</small><h3>Get their contact</h3><p>One plan, $99 per month, every contact. Price, usage rights, revisions and turnaround are on each profile.</p><a href="#pricing">See pricing</a></div>
-      <div class="step"><small>Step 3</small><h3>Work together directly</h3><p>Agree on the brief, then pay the creator directly. Guerdaa takes no commission on her work.</p><a href="#catalog">Pick a creator</a></div>
+      <div class="step"><small>Étape 1</small><h3>Trouvez des créatrices qui la vivent</h3><p>Parcourez des créatrices qui vivent avec une endométriose, un SOPK ou une autre maladie chronique. Regardez leur vidéo d'exemple.</p><a href="#catalogue">Voir les créatrices</a></div>
+      <div class="step"><small>Étape 2</small><h3>Obtenez leur contact</h3><p>Un seul abonnement, 99 € par mois, tous les contacts. Prix, droits d'usage, retouches et délai sont sur chaque profil.</p><a href="#tarif">Voir le tarif</a></div>
+      <div class="step"><small>Étape 3</small><h3>Travaillez en direct</h3><p>Vous validez le brief et vous payez la créatrice directement. Guerdaa ne prend aucune commission sur son travail.</p><a href="#catalogue">Choisir une créatrice</a></div>
     </div>
   </div></section>
 
   <section class="cta"><div class="wrap">
-    <h2>Living with a chronic illness? <span class="hl">Brands pay</span> for your videos.</h2>
-    <p>Free profile in 2 minutes. You set your price. Brands contact you.</p>
-    <a class="btn btn-orange" href="#creator">Create my free profile</a>
+    <h2>Tu vis avec une maladie chronique ? <span class="hl">Des marques paient</span> pour tes vidéos.</h2>
+    <p>Profil gratuit en 2 minutes. Tu fixes ton prix. Les marques te contactent.</p>
+    <a class="btn btn-orange" href="#creatrice">Créer mon profil gratuit</a>
   </div></section>
 </main>
 
-<!-- CREATOR -->
-<main id="v-creator" class="view" hidden>
+<!-- CRÉATRICE -->
+<main id="v-creatrice" class="view" hidden>
   <section class="hero split"><div class="wrap split__grid">
     <div>
-      <p class="label">For creators <span class="beta">Beta</span></p>
-      <h1>Living with a chronic illness? <span class="hl">Brands pay</span> for your videos.</h1>
-      <p class="hero__sub">Free profile in 2 minutes. You set your price. Brands contact you.</p>
+      <p class="label">Pour les créatrices <span class="beta">Bêta</span></p>
+      <h1>Tu vis avec une maladie chronique ? <span class="hl">Des marques paient</span> pour tes vidéos.</h1>
+      <p class="hero__sub">Profil gratuit en 2 minutes. Tu fixes ton prix. Les marques te contactent.</p>
     </div>
     <div class="card">
       <form id="fc" novalidate>
-        <p class="card__title">Create your profile</p>
+        <p class="card__title">Crée ton profil</p>
         <div class="fields">
-          <label class="f">First name<input type="text" id="c-name" autocomplete="given-name"></label>
-          <label class="f">Your condition
+          <label class="f">Ton prénom<input type="text" id="c-name" autocomplete="given-name"></label>
+          <label class="f">Ta maladie
             <select id="c-ill">
-              <option value="">Choose</option>
-              <option>Endometriosis</option><option>PCOS</option><option>Adenomyosis</option>
-              <option value="other">Other chronic illness</option>
+              <option value="">Choisis</option>
+              <option>Endométriose</option><option>SOPK</option><option>Adénomyose</option>
+              <option value="autre">Autre maladie chronique</option>
             </select>
           </label>
-          <label class="f" id="c-other-wrap" hidden>Which one?<input type="text" id="c-other"></label>
-          <div class="f">A sample video (30 seconds is enough)
-            <label class="file"><span id="c-file-name">No video yet</span><b>Choose</b><input type="file" id="c-video" accept="video/mp4,video/quicktime,video/webm"></label>
-            <span class="hint">No handle or social links in the video: brands reach you here.</span>
+          <label class="f" id="c-other-wrap" hidden>Laquelle ?<input type="text" id="c-other"></label>
+          <div class="f">Une vidéo d'exemple (30 secondes suffisent)
+            <label class="file"><span id="c-file-name">Aucune vidéo</span><b>Choisir</b><input type="file" id="c-video" accept="video/mp4,video/quicktime,video/webm"></label>
+            <span class="hint">Pas de pseudo ni de lien vers tes réseaux dans la vidéo : les marques te contactent ici.</span>
           </div>
-          <label class="f money">Your price per video<input type="number" id="c-price" min="20" step="5" inputmode="numeric"></label>
-          <label class="f">What the brand can do with your video
-            <select id="c-use"><option value="">Choose</option><option>Organic social, 12 months</option><option>Organic social and paid ads, 12 months</option></select>
+          <label class="f money">Ton prix pour une vidéo<input type="number" id="c-price" min="20" step="5" inputmode="numeric"></label>
+          <label class="f">Ce que la marque peut faire de ta vidéo
+            <select id="c-use"><option value="">Choisis</option><option>Ses réseaux, 12 mois</option><option>Ses réseaux et ses pubs, 12 mois</option></select>
           </label>
           <div class="two">
-            <label class="f">Revisions included<select id="c-rev"><option>1</option><option selected>2</option></select></label>
-            <label class="f">Delivery time<select id="c-delay"><option value="7">7 days</option><option value="14">14 days</option></select></label>
+            <label class="f">Retouches incluses<select id="c-rev"><option>1</option><option selected>2</option></select></label>
+            <label class="f">Délai de livraison<select id="c-delay"><option value="7">7 jours</option><option value="14">14 jours</option></select></label>
           </div>
-          <label class="f">Your email<input type="email" id="c-mail" autocomplete="email"><span class="hint">Only shared with verified brands that paid.</span></label>
+          <label class="f">Ton e-mail<input type="email" id="c-mail" autocomplete="email"><span class="hint">Visible seulement par les marques vérifiées qui ont payé.</span></label>
           <div class="checks">
-            <label class="c"><input type="checkbox" id="c-18"><span>I'm 18 or older.</span></label>
-            <label class="c"><input type="checkbox" id="c-health"><span>I agree that my condition is shown on my profile, visible to brands.</span></label>
-            <label class="c"><input type="checkbox" id="c-contact"><span>I agree to be contacted by brands to create videos.</span></label>
+            <label class="c"><input type="checkbox" id="c-18"><span>J'ai 18 ans ou plus.</span></label>
+            <label class="c"><input type="checkbox" id="c-health"><span>J'accepte que ma maladie soit affichée sur mon profil, visible par les marques.</span></label>
+            <label class="c"><input type="checkbox" id="c-contact"><span>J'accepte d'être contactée par des marques pour créer des vidéos.</span></label>
           </div>
           <p class="err" id="c-err" role="alert" hidden></p>
-          <button class="btn btn-orange" type="submit">Create my profile</button>
+          <button class="btn btn-orange" type="submit">Créer mon profil</button>
         </div>
       </form>
       <div class="done" id="c-done" hidden>
-        <h2>You're in.</h2>
-        <p>Your profile goes live within 24 hours, once reviewed. We'll email you when it's live.</p>
-        <p class="fine">Want it deleted? Reply to that email anytime.</p>
-        <p class="fine" id="c-preview" hidden>Preview: nothing was sent.</p>
+        <h2>C'est envoyé.</h2>
+        <p>Ton profil sera en ligne sous 24 h, une fois relu. On t'écrit quand il est en ligne.</p>
+        <p class="fine">Tu veux le supprimer ? Réponds simplement à ce mail, à tout moment.</p>
+        <p class="fine" id="c-preview" hidden>Aperçu : rien n'a été envoyé.</p>
       </div>
     </div>
   </div></section>
 </main>
 
-<!-- BRANDS -->
-<main id="v-brands" class="view" hidden>
-  <section class="hero split" id="pricing"><div class="wrap split__grid">
+<!-- MARQUES -->
+<main id="v-marques" class="view" hidden>
+  <section class="hero split" id="tarif"><div class="wrap split__grid">
     <div>
-      <p class="label">For brands <span class="beta">Beta</span></p>
-      <h1>UGC creators who <span class="hl">live your customers'</span> condition.</h1>
-      <p class="hero__sub">They talk like your customers because they live the same thing. You pay them directly, with no commission.</p>
+      <p class="label">Pour les marques <span class="beta">Bêta</span></p>
+      <h1>Des créatrices UGC qui <span class="hl">vivent la maladie</span> de vos clientes.</h1>
+      <p class="hero__sub">Elles parlent comme vos clientes, parce qu'elles vivent la même chose. Vous les payez directement, sans commission.</p>
     </div>
     <div class="card">
-      <p class="card__title">All creator contacts</p>
-      <div class="price"><b>$99</b><span>per month</span></div>
-      <p class="fine">Cancel anytime.</p>
-      <ul class="ticks"><li>Contact details for every creator</li><li>Price, usage rights, revisions and turnaround on every profile</li><li>A ready-to-sign usage rights agreement</li><li>Pay creators directly, no commission</li></ul>
-      <a class="btn full" href="#catalog" id="to-cat">See the creators</a>
+      <p class="card__title">Tous les contacts</p>
+      <div class="price"><b>99 €</b><span>par mois</span></div>
+      <p class="fine">Sans engagement. Résiliable à tout moment.</p>
+      <ul class="ticks"><li>Le contact de toutes les créatrices</li><li>Prix, droits d'usage, retouches et délai sur chaque profil</li><li>Un modèle de contrat de cession de droits, prêt à signer</li><li>Vous payez la créatrice directement, sans commission</li></ul>
+      <a class="btn full" href="#catalogue" id="to-cat">Voir les créatrices</a>
     </div>
   </div></section>
-  <section class="catalog" id="catalog"><div class="wrap">
-    <h2>Pick a creator.</h2>
-    <p class="catalog__sub">Every creator lives the condition she talks about.</p>
-    <div class="chips" id="chips" role="group" aria-label="Filter by condition"></div>
+  <section class="catalog" id="catalogue"><div class="wrap">
+    <h2>Choisissez une créatrice.</h2>
+    <p class="catalog__sub">Chaque créatrice vit la maladie dont elle parle.</p>
+    <div class="chips" id="chips" role="group" aria-label="Filtrer par maladie"></div>
     <div class="grid" id="grid"></div>
-    <p class="rule">Conditions are self-reported by each creator. Platform rules: creators share their own experience, never that a product treats or cures a condition. Paid videos are always disclosed as ads.</p>
+    <p class="rule">Maladie déclarée par chaque créatrice. Règles de la plateforme : une créatrice raconte son vécu, jamais qu'un produit soigne une maladie. Les vidéos payées sont toujours signalées comme publicité.</p>
   </div></section>
 </main>
 
 <dialog id="pay" aria-labelledby="pay-t">
   <form class="pay" id="fp" novalidate>
-    <div class="pay__top"><h2 id="pay-t">See contact</h2><button class="x" type="button" id="pay-close" aria-label="Close">×</button></div>
-    <div class="price" id="pay-price"><b>$99</b><span>per month, cancel anytime</span></div>
+    <div class="pay__top"><h2 id="pay-t">Voir le contact</h2><button class="x" type="button" id="pay-close" aria-label="Fermer">×</button></div>
+    <div class="price" id="pay-price"><b>99 €</b><span>par mois, sans engagement</span></div>
     <div class="fields" style="margin-top:0">
-      <label class="f">Company name<input type="text" id="p-co" autocomplete="organization"></label>
-      <label class="f">Company website<input type="text" id="p-site" inputmode="url" placeholder="yourbrand.com"></label>
-      <label class="f">Work email<input type="email" id="p-mail" autocomplete="email"><span class="hint">No Gmail, Yahoo or Outlook: we verify every company to protect our creators.</span></label>
+      <label class="f">Nom de l'entreprise<input type="text" id="p-co" autocomplete="organization"></label>
+      <label class="f">Numéro SIRET<input type="text" id="p-siret" inputmode="numeric" maxlength="17" placeholder="14 chiffres"></label>
+      <label class="f">E-mail professionnel<input type="email" id="p-mail" autocomplete="email"><span class="hint">Pas de Gmail, Hotmail ou Yahoo : on vérifie chaque entreprise pour protéger les créatrices.</span></label>
       <p class="err" id="p-err" role="alert" hidden></p>
-      <button class="btn btn-orange" type="submit" id="pay-btn">Pay $99 by card</button>
+      <button class="btn btn-orange" type="submit" id="pay-btn">Payer 99 € par carte</button>
     </div>
-    <p class="fine" id="pay-fine">Secure payment by Stripe. Contacts and the agreement template arrive by email once your company is verified, within 24 hours.</p>
+    <p class="fine" id="pay-fine">Paiement sécurisé par Stripe. Les contacts et le modèle de contrat arrivent par e-mail après vérification de l'entreprise, sous 24 h.</p>
   </form>
   <div class="pay" id="pay-done" hidden>
-    <div class="pay__top"><h2 id="done-t">Payment received.</h2><button class="x" type="button" id="pay-ok" aria-label="Close">×</button></div>
-    <p style="color:var(--muted)" id="done-p">We verify your company within 24 hours. Then you get every creator's contact by email.</p>
-    <p class="fine" id="done-preview">Preview: nothing was sent.</p>
+    <div class="pay__top"><h2 id="done-t">Paiement reçu.</h2><button class="x" type="button" id="pay-ok" aria-label="Fermer">×</button></div>
+    <p style="color:var(--muted)" id="done-p">On vérifie votre entreprise sous 24 h. Vous recevez ensuite le contact de toutes les créatrices par e-mail.</p>
+    <p class="fine" id="done-preview">Aperçu : rien n'a été envoyé.</p>
   </div>
 </dialog>
 
 <footer><div class="wrap foot">
   <img src="assets/logo-guerdaa.png" width="826" height="166" alt="Guerdaa">
-  <p>UGC creators who live it. © 2026 Guerdaa · Not medical advice · <a href="/mentions-legales">Legal notice</a></p>
+  <p>Des créatrices UGC qui vivent la maladie. © 2026 Guerdaa · Ne remplace pas un avis médical · <a href="/mentions-legales">Mentions légales</a></p>
 </div></footer>
 
 <script src="assets/supabase.js"></script>
@@ -353,7 +353,7 @@ posthog.register({site:'guerdaa-ugc'});
   const CFG = {
     url: 'https://gnpzjmvxguuitaidupth.supabase.co',
     key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImducHpqbXZ4Z3V1aXRhaWR1cHRoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODEzNTA3NDAsImV4cCI6MjA5NjkyNjc0MH0.x6C10N8upAGrQULOglNphu95Rik0t3S2nVC1Xf4envE',
-    pay: 'https://buy.stripe.com/test_14A5kF6O05Cz7Fw04P1oI01',
+    pay: 'https://buy.stripe.com/test_4gM9AVegs1mjgc27xh1oI00',
     maxVideo: 50 * 1024 * 1024
   };
   let sb = null;
@@ -362,13 +362,13 @@ posthog.register({site:'guerdaa-ugc'});
   const $ = id => document.getElementById(id);
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-  /* video wall: format examples until real creator videos exist */
+  /* mur de vidéos : des exemples de formats, jusqu'à ce qu'il y ait de vraies vidéos */
   const SHADES = ['linear-gradient(165deg,#c98a6a,#5a3b2e)', 'linear-gradient(165deg,#8a5a44,#2f221c)', 'linear-gradient(165deg,#e7b899,#7b4f3c)', 'linear-gradient(165deg,#5d4a3f,#241b16)', 'linear-gradient(165deg,#d9a184,#6e4636)', 'linear-gradient(165deg,#b9775a,#3b2a22)'];
   const FORMATS = [
-    ['flare day, <b>still filming</b>', 'Endometriosis'], ['honest review <b>after 30 days</b>', 'PCOS'],
-    ["what's in my bag: <b>flare edition</b>", 'Endometriosis'], ['my <b>low-pain</b> morning routine', 'Adenomyosis'],
-    ['GRWM on a <b>pain day</b>', 'Endometriosis'], ['PCOS-friendly <b>breakfast</b>', 'PCOS'],
-    ['unboxing my new <b>heating pad</b>', 'Endometriosis'], ['day in my life <b>with endo</b>', 'Endometriosis']
+    ['jour de crise, <b>je filme quand même</b>', 'Endométriose'], ['mon avis honnête <b>après 30 jours</b>', 'SOPK'],
+    ['dans mon sac : <b>spécial crise</b>', 'Endométriose'], ['ma routine du matin, <b>jour sans douleur</b>', 'Adénomyose'],
+    ['je me prépare <b>un jour de douleur</b>', 'Endométriose'], ['mon petit-déj <b>spécial SOPK</b>', 'SOPK'],
+    ['unboxing de ma <b>bouillotte</b>', 'Endométriose'], ['une journée <b>avec l’endo</b>', 'Endométriose']
   ];
   const clip = (k, inner) => `<div class="clip" style="background:${SHADES[k % SHADES.length]}">${inner}</div>`;
   const fmtClip = (f, k) => clip(k, `<p class="clip__cap">${f[0]}</p><span class="clip__tag">${esc(f[1])}</span><span class="clip__bar"><i style="width:${25 + (k * 17) % 60}%"></i></span>`);
@@ -380,33 +380,33 @@ posthog.register({site:'guerdaa-ugc'});
   };
   buildWall(FORMATS.map(fmtClip));
 
-  const ILL = ['All', 'Endometriosis', 'PCOS', 'Adenomyosis'];
+  const ILL = ['Toutes', 'Endométriose', 'SOPK', 'Adénomyose'];
   const SH2 = ['linear-gradient(165deg,#e7b899,#7b4f3c)', 'linear-gradient(165deg,#c98a6a,#5a3b2e)', 'linear-gradient(165deg,#d9a184,#6e4636)', 'linear-gradient(165deg,#8a5a44,#2f221c)'];
   const PLAY = '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3.5 2.2v9.6L11.5 7z" fill="currentColor"/></svg>';
   const LOCK = '<svg viewBox="0 0 14 14" width="14" height="14" aria-hidden="true"><rect x="2.5" y="6" width="9" height="6.5" rx="1.5" fill="currentColor"/><path d="M4.5 6V4.5a2.5 2.5 0 0 1 5 0V6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>';
-  let filter = 'All', profiles = [], mode = 'loading';
+  let filter = 'Toutes', profiles = [], mode = 'loading';
 
   const chips = $('chips'), grid = $('grid');
   const renderChips = () => { chips.innerHTML = ILL.map(x => `<button class="chip" type="button" data-f="${esc(x)}" aria-pressed="${x === filter}">${esc(x)}</button>`).join(''); };
   const renderGrid = () => {
     chips.hidden = !profiles.length;
-    if (mode === 'loading') { grid.innerHTML = '<p class="sample">Loading creators…</p>'; return; }
-    const list = profiles.map((p, k) => ({ ...p, bg: SH2[k % SH2.length] })).filter(p => filter === 'All' || p.i === filter);
+    if (mode === 'loading') { grid.innerHTML = '<p class="sample">Chargement des créatrices…</p>'; return; }
+    const list = profiles.map((p, k) => ({ ...p, bg: SH2[k % SH2.length] })).filter(p => filter === 'Toutes' || p.i === filter);
     if (!profiles.length) {
-      grid.innerHTML = '<div class="empty"><p class="empty__t">The first creators are joining now.</p><p>Get early access: we email you as soon as the catalog opens. No payment now.</p><button class="btn btn-orange" type="button" id="early">Get early access</button></div>';
+      grid.innerHTML = '<div class="empty"><p class="empty__t">Les premières créatrices arrivent.</p><p>Accès anticipé : on vous écrit dès que le catalogue ouvre. Aucun paiement maintenant.</p><button class="btn btn-orange" type="button" id="early">Accès anticipé</button></div>';
       return;
     }
-    if (!list.length) { grid.innerHTML = '<p class="sample" style="grid-column:1/-1">No creator for this condition yet.</p>'; return; }
+    if (!list.length) { grid.innerHTML = '<p class="sample" style="grid-column:1/-1">Pas encore de créatrice pour cette maladie.</p>'; return; }
     grid.innerHTML = list.map(p => `<article class="pro">
         <div class="pro__vid" style="background:${p.bg}">${p.url ? `<video src="${esc(p.url)}" preload="metadata" playsinline controls></video>` : `<span class="pro__play">${PLAY}</span>`}</div>
-        <div class="pro__head"><span class="avatar" aria-hidden="true">${esc(String(p.n).charAt(0).toUpperCase())}</span><div><p class="pro__name">${esc(p.n)}</p><p class="pro__ill">${esc(p.i)}</p></div><span class="pro__price">$${esc(p.p)}</span></div>
-        <div class="pro__terms"><span>${esc(p.u)}, 12 months</span><span>${esc(p.r)} revision${p.r > 1 ? 's' : ''} · ${esc(p.d)}-day delivery</span></div>
-        <button class="btn lock" type="button" data-n="${esc(p.n)}">${LOCK} See contact</button>
+        <div class="pro__head"><span class="avatar" aria-hidden="true">${esc(String(p.n).charAt(0).toUpperCase())}</span><div><p class="pro__name">${esc(p.n)}</p><p class="pro__ill">${esc(p.i)}</p></div><span class="pro__price">${esc(p.p)} €</span></div>
+        <div class="pro__terms"><span>${esc(p.u)}, 12 mois</span><span>${esc(p.r)} retouche${p.r > 1 ? 's' : ''} · livraison en ${esc(p.d)} jours</span></div>
+        <button class="btn lock" type="button" data-n="${esc(p.n)}">${LOCK} Voir le contact</button>
       </article>`).join('');
   };
   const loadCatalog = async () => {
     try {
-      if (!sb) throw new Error('offline');
+      if (!sb) throw new Error('hors ligne');
       const { data, error } = await sb.from('ugc_creatrices').select('id,prenom,maladie,prix,usage,retouches,delai,video_path');
       if (error) throw error;
       const paths = data.map(r => r.video_path);
@@ -415,7 +415,7 @@ posthog.register({site:'guerdaa-ugc'});
         const { data: signed } = await sb.storage.from('ugc-videos').createSignedUrls(paths, 3600);
         (signed || []).forEach(s => { if (s.signedUrl) urls[s.path] = s.signedUrl; });
       }
-      profiles = data.map(r => ({ n: r.prenom, i: r.maladie, p: r.prix, u: /ads/.test(r.usage) ? 'Social + ads' : 'Social', r: r.retouches, d: r.delai, url: urls[r.video_path] || '' }));
+      profiles = data.map(r => ({ n: r.prenom, i: r.maladie, p: r.prix, u: /pubs|ads/.test(r.usage) ? 'Réseaux + pubs' : 'Réseaux', r: r.retouches, d: r.delai, url: urls[r.video_path] || '' }));
       mode = 'live';
       $('bar').hidden = true;
       const real = profiles.filter(p => p.url);
@@ -427,16 +427,16 @@ posthog.register({site:'guerdaa-ugc'});
   };
   chips.addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; filter = b.dataset.f; renderChips(); renderGrid(); });
   document.querySelectorAll('.tile[data-filter]').forEach(t => t.addEventListener('click', () => { filter = t.dataset.filter; renderChips(); renderGrid(); }));
-  $('to-cat').addEventListener('click', e => { e.preventDefault(); $('catalog').scrollIntoView({ behavior: 'smooth' }); });
+  $('to-cat').addEventListener('click', e => { e.preventDefault(); $('catalogue').scrollIntoView({ behavior: 'smooth' }); });
 
   const dlg = $('pay'), fp = $('fp'), payDone = $('pay-done');
   let clicked = '', waitlist = false;
   const openDlg = (name, early) => {
     clicked = name; waitlist = early;
-    $('pay-t').textContent = early ? 'Get early access' : `See ${name}'s contact`;
+    $('pay-t').textContent = early ? 'Accès anticipé' : `Voir le contact de ${name}`;
     $('pay-price').hidden = early;
-    $('pay-btn').textContent = early ? 'Notify me' : 'Pay $99 by card';
-    $('pay-fine').textContent = early ? 'We email you when the first creators are live. No payment now.' : 'Secure payment by Stripe. Contacts and the agreement template arrive by email once your company is verified, within 24 hours.';
+    $('pay-btn').textContent = early ? 'Me prévenir' : 'Payer 99 € par carte';
+    $('pay-fine').textContent = early ? 'On vous écrit dès que les premières créatrices sont en ligne. Aucun paiement maintenant.' : 'Paiement sécurisé par Stripe. Les contacts et le modèle de contrat arrivent par e-mail après vérification de l’entreprise, sous 24 h.';
     fp.hidden = false; payDone.hidden = true; $('p-err').hidden = true;
     if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
   };
@@ -447,8 +447,8 @@ posthog.register({site:'guerdaa-ugc'});
     openDlg(b.dataset.n, false);
   });
   const showDone = preview => {
-    $('done-t').textContent = waitlist ? "You're on the list." : 'Payment received.';
-    $('done-p').textContent = waitlist ? 'We email you as soon as the first creators are live.' : "We verify your company within 24 hours. Then you get every creator's contact by email.";
+    $('done-t').textContent = waitlist ? 'C’est noté.' : 'Paiement reçu.';
+    $('done-p').textContent = waitlist ? 'On vous écrit dès que les premières créatrices sont en ligne.' : 'On vérifie votre entreprise sous 24 h. Vous recevez ensuite le contact de toutes les créatrices par e-mail.';
     $('done-preview').hidden = !preview;
     fp.hidden = true; payDone.hidden = false;
   };
@@ -456,62 +456,61 @@ posthog.register({site:'guerdaa-ugc'});
   $('pay-close').addEventListener('click', closeDlg);
   $('pay-ok').addEventListener('click', closeDlg);
 
-  const FREE = /@(gmail|googlemail|yahoo|ymail|hotmail|outlook|live|msn|aol|icloud|me|mac|proton|protonmail|gmx|mail|zoho|comcast|att|verizon)\./i;
+  const FREE = /@(gmail|googlemail|hotmail|outlook|live|msn|yahoo|ymail|icloud|me|orange|free|sfr|laposte|wanadoo|neuf|bbox|aol|proton|protonmail|gmx)\./i;
   const MAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
-  const SITE = /^[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}(\/\S*)?$/i;
   const uuid = () => (crypto.randomUUID ? crypto.randomUUID() : 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => { const r = Math.random() * 16 | 0; return (c === 'x' ? r : (r & 3 | 8)).toString(16); }));
 
   fp.addEventListener('submit', async e => {
     e.preventDefault();
     const err = $('p-err'), btn = fp.querySelector('button[type=submit]');
     const co = $('p-co').value.trim();
-    const site = $('p-site').value.trim().replace(/^https?:\/\//i, '').replace(/^www\./i, '');
+    const siret = $('p-siret').value.replace(/\s/g, '');
     const mail = $('p-mail').value.trim();
     let msg = '';
-    if (!co) msg = 'Enter your company name.';
-    else if (!SITE.test(site)) msg = 'Enter your company website, like yourbrand.com.';
-    else if (!MAIL.test(mail)) msg = 'This email looks wrong.';
-    else if (FREE.test(mail)) msg = 'Use your company email.';
+    if (!co) msg = 'Indiquez le nom de l’entreprise.';
+    else if (!/^\d{14}$/.test(siret)) msg = 'Le SIRET fait 14 chiffres.';
+    else if (!MAIL.test(mail)) msg = 'Cet e-mail semble incorrect.';
+    else if (FREE.test(mail)) msg = 'Utilisez l’e-mail de votre entreprise.';
     err.textContent = msg; err.hidden = !msg;
     if (msg) return;
     if (!sb || mode === 'offline') { showDone(true); return; }
     const label = btn.textContent;
-    btn.disabled = true; btn.textContent = 'One moment…';
+    btn.disabled = true; btn.textContent = 'Un instant…';
     const id = uuid();
-    const { error } = await sb.from('ugc_marques').insert({ id, entreprise: co, site, email: mail, creatrice_cliquee: clicked });
+    const { error } = await sb.from('ugc_marques').insert({ id, entreprise: co, siret, email: mail, creatrice_cliquee: clicked });
     btn.disabled = false; btn.textContent = label;
-    if (error) { err.textContent = 'Something went wrong. Please try again in a moment.'; err.hidden = false; return; }
-    if (waitlist) { track('acces_anticipe', { site }); showDone(false); return; }
-    track('vers_paiement', { montant: 99, devise: 'USD' });
+    if (error) { err.textContent = 'Ça n’a pas marché. Réessayez dans un instant.'; err.hidden = false; return; }
+    if (waitlist) { track('acces_anticipe'); showDone(false); return; }
+    track('vers_paiement', { montant: 99, devise: 'EUR' });
     location.href = `${CFG.pay}?client_reference_id=${encodeURIComponent(id)}&prefilled_email=${encodeURIComponent(mail)}`;
   });
 
   const fc = $('fc'), ill = $('c-ill'), vid = $('c-video');
-  ill.addEventListener('change', () => { $('c-other-wrap').hidden = ill.value !== 'other'; });
-  vid.addEventListener('change', () => { $('c-file-name').textContent = vid.files.length ? vid.files[0].name : 'No video yet'; });
+  ill.addEventListener('change', () => { $('c-other-wrap').hidden = ill.value !== 'autre'; });
+  vid.addEventListener('change', () => { $('c-file-name').textContent = vid.files.length ? vid.files[0].name : 'Aucune vidéo'; });
   fc.addEventListener('submit', async e => {
     e.preventDefault();
     const err = $('c-err'), btn = fc.querySelector('button[type=submit]');
     const file = vid.files[0];
     let msg = '';
-    if (!$('c-name').value.trim()) msg = 'Add your first name.';
-    else if (!ill.value || (ill.value === 'other' && !$('c-other').value.trim())) msg = 'Tell us your condition.';
-    else if (!file) msg = 'Add a sample video.';
-    else if (file.size > CFG.maxVideo) msg = 'Your video is over 50 MB. Send a shorter one.';
-    else if (!(+$('c-price').value >= 20)) msg = 'Set your price ($20 minimum).';
-    else if (!$('c-use').value) msg = 'Choose what the brand can do with your video.';
-    else if (!MAIL.test($('c-mail').value.trim())) msg = 'This email looks wrong.';
-    else if (!$('c-18').checked) msg = 'Guerdaa is for people 18 and older.';
-    else if (!$('c-health').checked || !$('c-contact').checked) msg = 'Tick both agreements to appear in the catalog.';
+    if (!$('c-name').value.trim()) msg = 'Ton prénom manque.';
+    else if (!ill.value || (ill.value === 'autre' && !$('c-other').value.trim())) msg = 'Indique ta maladie.';
+    else if (!file) msg = 'Ajoute une vidéo d’exemple.';
+    else if (file.size > CFG.maxVideo) msg = 'Ta vidéo dépasse 50 Mo. Envoie une version plus courte.';
+    else if (!(+$('c-price').value >= 20)) msg = 'Indique ton prix (20 € minimum).';
+    else if (!$('c-use').value) msg = 'Dis ce que la marque peut faire de ta vidéo.';
+    else if (!MAIL.test($('c-mail').value.trim())) msg = 'Ton e-mail semble incorrect.';
+    else if (!$('c-18').checked) msg = 'Guerdaa est réservé aux 18 ans et plus.';
+    else if (!$('c-health').checked || !$('c-contact').checked) msg = 'Coche les deux accords pour apparaître dans le catalogue.';
     err.textContent = msg; err.hidden = !msg;
     if (msg) return;
-    const maladie = ill.value === 'other' ? $('c-other').value.trim() : ill.value;
+    const maladie = ill.value === 'autre' ? $('c-other').value.trim() : ill.value;
     const done = preview => { track('profil_cree', { maladie, simule: !!preview }); fc.hidden = true; $('c-done').hidden = false; $('c-preview').hidden = !preview; };
     if (!sb || mode === 'offline') { done(true); return; }
-    btn.disabled = true; btn.textContent = 'Uploading your video…';
+    btn.disabled = true; btn.textContent = 'Envoi de ta vidéo…';
     const ext = ((file.name.split('.').pop() || 'mp4').toLowerCase().replace(/[^a-z0-9]/g, '')) || 'mp4';
     const path = `en_attente/${uuid()}.${ext}`;
-    const fail = () => { btn.disabled = false; btn.textContent = 'Create my profile'; err.textContent = 'Upload failed. Check your connection and try again.'; err.hidden = false; };
+    const fail = () => { btn.disabled = false; btn.textContent = 'Créer mon profil'; err.textContent = 'L’envoi a échoué. Vérifie ta connexion et réessaie.'; err.hidden = false; };
     const up = await sb.storage.from('ugc-videos').upload(path, file, { contentType: file.type || 'video/mp4', upsert: false });
     if (up.error) { fail(); return; }
     const ins = await sb.from('ugc_creatrices').insert({
@@ -525,15 +524,15 @@ posthog.register({site:'guerdaa-ugc'});
 
   const show = () => {
     const h = location.hash.slice(1);
-    if (h === 'catalog' || h === 'pricing') {
-      document.querySelectorAll('.view').forEach(m => { m.hidden = m.id !== 'v-brands'; });
+    if (h === 'catalogue' || h === 'tarif') {
+      document.querySelectorAll('.view').forEach(m => { m.hidden = m.id !== 'v-marques'; });
       const t = $(h); if (t) t.scrollIntoView();
       track('visite_marques');
       return;
     }
-    const v = ['creator', 'brands'].includes(h) ? h : 'home';
+    const v = ['creatrice', 'marques'].includes(h) ? h : 'home';
     document.querySelectorAll('.view').forEach(m => { m.hidden = m.id !== 'v-' + v; });
-    if (v === 'brands') track('visite_marques');
+    if (v === 'marques') track('visite_marques');
     window.scrollTo(0, 0);
   };
   renderChips(); renderGrid(); loadCatalog();

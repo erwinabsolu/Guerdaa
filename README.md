@@ -1,6 +1,6 @@
 # Guerdaa
 
-UGC creators who live it : marketplace de créatrices UGC qui vivent avec une maladie chronique (endométriose, SOPK, adénomyose…), en anglais, pour le marché américain. Version bêta.
+Marketplace de créatrices UGC qui vivent avec une maladie chronique (endométriose, SOPK, adénomyose, maladies auto-immunes…), en français, pour le marché français. Version bêta.
 
 Site statique (HTML et CSS, sans étape de build), déployé sur Vercel.
 
@@ -17,7 +17,7 @@ Site statique (HTML et CSS, sans étape de build), déployé sur Vercel.
 - Inscription créatrice : la vidéo va dans le bucket privé `ugc-videos` (dossier `en_attente/`), le profil dans la table `ugc_creatrices` avec le statut `en_attente`.
 - Publier un profil : passer `statut` à `publie` dans Supabase. Seuls les profils publiés sont visibles, sans leur e-mail.
 - Catalogue vide : les marques laissent leur contact pour un accès anticipé (table `ugc_marques`, `creatrice_cliquee = early_access`).
-- Catalogue rempli : la marque clique sur « See contact », laisse entreprise, site et e-mail pro, puis paie 99 $ par mois par lien Stripe (`client_reference_id` = id de la ligne `ugc_marques`).
+- Catalogue rempli : la marque clique sur « Voir le contact », laisse entreprise, SIRET et e-mail pro, puis paie 99 € par mois par lien Stripe (`client_reference_id` = id de la ligne `ugc_marques`).
 - Mesure : PostHog (événements `profil_cree`, `visite_marques`, `clic_voir_contact`, `acces_anticipe`, `vers_paiement`).
 
 ## Avant d'ouvrir le paiement
