@@ -134,6 +134,7 @@ label.f,.f{display:grid;gap:6px;font-weight:600;font-size:14px}
 label.c{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;align-items:start;font-weight:400;font-size:14px;line-height:1.45}
 label.c input{width:20px;height:20px;margin:0;accent-color:var(--orange)}
 .err{color:#a32b00;font-weight:600;font-size:14px}
+.fine a{color:var(--orange-text);font-weight:600;text-underline-offset:3px}
 .fields .btn{width:100%}
 .done{display:grid;gap:10px}
 .done h2{font-size:30px;line-height:1.1}
@@ -280,11 +281,12 @@ posthog.register({site:'guerdaa-ugc'});
           <label class="f">Ton e-mail<input type="email" id="c-mail" autocomplete="email"><span class="hint">Visible seulement par les marques vérifiées qui ont payé.</span></label>
           <div class="checks">
             <label class="c"><input type="checkbox" id="c-18"><span>J'ai 18 ans ou plus.</span></label>
-            <label class="c"><input type="checkbox" id="c-health"><span>J'accepte que ma maladie soit affichée sur mon profil, visible par les marques.</span></label>
+            <label class="c"><input type="checkbox" id="c-health"><span>J'accepte que mon prénom, ma maladie et ma vidéo soient visibles sur mon profil public Guerdaa.</span></label>
             <label class="c"><input type="checkbox" id="c-contact"><span>J'accepte d'être contactée par des marques pour créer des vidéos.</span></label>
           </div>
           <p class="err" id="c-err" role="alert" hidden></p>
           <button class="btn btn-orange" type="submit">Créer mon profil</button>
+          <p class="fine">Ton e-mail n'est jamais affiché. Comment on utilise tes données : <a href="/confidentialite">politique de confidentialité</a>.</p>
         </div>
       </form>
       <div class="done" id="c-done" hidden>
@@ -334,6 +336,7 @@ posthog.register({site:'guerdaa-ugc'});
       <button class="btn btn-orange" type="submit" id="pay-btn">Payer 99 € par carte</button>
     </div>
     <p class="fine" id="pay-fine">Paiement sécurisé par Stripe. Les contacts et le modèle de contrat arrivent par e-mail après vérification de l'entreprise, sous 24 h.</p>
+    <p class="fine"><a href="/confidentialite">Politique de confidentialité</a></p>
   </form>
   <div class="pay" id="pay-done" hidden>
     <div class="pay__top"><h2 id="done-t">Paiement reçu.</h2><button class="x" type="button" id="pay-ok" aria-label="Fermer">×</button></div>
@@ -344,7 +347,7 @@ posthog.register({site:'guerdaa-ugc'});
 
 <footer><div class="wrap foot">
   <img src="assets/logo-guerdaa.png" width="826" height="166" alt="Guerdaa">
-  <p>Des créatrices UGC qui vivent la maladie. © 2026 Guerdaa · Ne remplace pas un avis médical · <a href="/mentions-legales">Mentions légales</a></p>
+  <p>Des créatrices UGC qui vivent la maladie. © 2026 Guerdaa · Ne remplace pas un avis médical · <a href="/confidentialite">Confidentialité</a> · <a href="/mentions-legales">Mentions légales</a></p>
 </div></footer>
 
 <script src="assets/supabase.js"></script>
