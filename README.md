@@ -1,3 +1,9 @@
+# Guerdaa (redirigé vers MUZVI)
+
+Depuis le 10 décembre 2026, la marketplace s'appelle MUZVI et vit sur https://www.muzvi.com (repo erwinabsolu/muzvi). Ce dépôt ne sert plus qu'à rediriger guerdaa.com vers muzvi.com.
+
+---
+
 # Guerdaa
 
 Marketplace de créatrices UGC qui vivent avec une maladie chronique (endométriose, SOPK, adénomyose, maladies auto-immunes…), en français, pour le marché français. Version bêta.
